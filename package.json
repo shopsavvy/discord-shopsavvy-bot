@@ -1,0 +1,22 @@
+{
+  "name": "discord-shopsavvy-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for ShopSavvy product search and price comparison",
+  "main": "src/bot.ts",
+  "scripts": {
+    "start": "bun run src/bot.ts",
+    "dev": "bun run --watch src/bot.ts",
+    "deploy-commands": "bun run src/deploy-commands.ts",
+    "test": "./test.sh"
+  },
+  "keywords": ["discord", "shopsavvy", "price-comparison", "shopping", "bot"],
+  "license": "MIT",
+  "dependencies": {
+    "@shopsavvy/sdk": "^1.0.2",
+    "discord.js": "^14.16.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
